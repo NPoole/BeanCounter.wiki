@@ -1,5 +1,21 @@
 # Building Your Own BeanCounter
 
+Building your own BeanCounter breaks down into the following steps: Get PCBs, Get a Printed Chassis, Populate the PCB, Final Assembly, and Programming.
+
+## Get PCBs
+
+You can find the Eagle design files for the PCBs in the `hardware` directory of this repo. Because the two boards are combined in one Eagle design for reference, you won't be able to generate production files directly from this Eagle board file. You'll need to either separate the two boards or you can use the production Gerber files in the `production` subdirectory which contain panelized parts for two BeanCounters. I recommend the second option, because it's always good to have backup PCBs. There are a wide variety of PCB manufacturers available for your consideration, but we've partnered with [PCBWay](https://www.pcbway.com/) for the [Crowd Supply campaign](https://www.crowdsupply.com/great-big-factory/beancounter) fulfillment.
+
+## Get a Printed Chassis
+
+The 3D Printed portion of the BeanCounter can be SLA printed from any resin that isn't transparent. The darker and more opaque that you can make this part, the better the display contrast will be. You can find the Fusion 360 design files as well as various mesh file formats ready for printing in the `hardware/cad` directory of this repo. If you don't have access to an SLA printer, you can order prints from a variety of online services. We've partnered with [Wenext](https://www.wenext.com/) for the [Crowd Supply campaign](https://www.crowdsupply.com/great-big-factory/beancounter) fulfillment.
+
+## Populate the PCB
+
+You should reference the Eagle design files while assembling the PCB, but I've also prepared an [Assembly Sheet]() for easy reference. You can find the assembly sheet in the `docs` directory of this repo. If you have experience with reflow soldering, I recommend ordering a stencil from your PCB manufacturer and reflow soldering the assembly. If you don't have the tools or experience to reflow solder the board, you may be able to solder it with an iron, the only challenge will be the ATtiny, which is a small leadless package. You should be able to manage by tinning the pads with solder and then using a hot air soldering station to keep the solder molten while mounting the package with tweezers. It will be tricky, but it's possible. 
+
+The following is a list of parts that you'll need to populate the boards. The parts marked with an asterisk (*) are parts that would be difficult to substitute. Everything else on the list could easily be substituted for an equivalent part from a different manufacturer. The battery holder is not included on this BOM. If you want to use the coin cell battery you'll need a Linx Technologies BAT-HLD-001-TR or equivalent battery holder. Otherwise, you can use whatever battery holder you'd like, attach it with strong mounting tape, and solder the leads to the GND and 3V external power pins. 
+
 ## Bill of Materials
 |     |                           |                        |                                                | 
 |-----|---------------------------|------------------------|------------------------------------------------| 
