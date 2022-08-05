@@ -37,3 +37,19 @@ With the PCBs each populated, you need to mount them in the chassis. This should
 
 ## Programming
 
+The firmware for BeanCounter is written in Arduino and can be found in the `firmware` folder of this repo. In order to program your BreanCounter, you'll need to have an appropriate hardware programmer, such as a [Pocket AVR Programmer](https://www.sparkfun.com/products/9825), Atmel ICE, or an Arduino-compatible board running the ArduinoISP sketch. There is a standard 6-pin AVRISP header on the bottom of the BeanCounter to which you'll attach your programmer. You'll also need to install the brilliant [ATTinyCore](https://github.com/SpenceKonde/ATTinyCore/tree/Old_master) boards package for your Arduino IDE, which can now be done through Arduino's Board Manager. With the BeanCounter sketch open, you should select "ATtiny261/461/861(a)" from the boards menu. Now select the following board settings: 
+
+* Chip: ATtiny861(a)
+* Clock Source: 16MHz (PLL)
+* Pin Mapping: New Style (down each side)
+* Timer 1 Clock: CPU (CPU Frequency)
+* LTO: Enabled
+* tinyNeoPixel Port: Port A
+* millis()/micros(): Enabled
+* Save EEPROM: EEPROM Retained
+* B.O.D. Level: B.O.D. Disabled
+
+Ensure that your programmer is selected and then, with the hardware programmer connected to the BeanCounter, press "Burn Bootloader." There is no bootloader, of course, but this runs the commands necessary to set the fuse bits in the ATtiny. Once this completes successfully, press "Upload using Programmer" from the `sketch` menu. Once this is completed, your BeanCounter should be programmed. Enjoy! 
+
+
+
