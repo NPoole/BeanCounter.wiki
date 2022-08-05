@@ -6,3 +6,4 @@
 * [Setup Menu](https://github.com/NPoole/BeanCounter/wiki/Setup-Menu)
   * [Part Pitch](https://github.com/NPoole/BeanCounter/wiki/Part-Pitch)
 * [External Power](https://github.com/NPoole/BeanCounter/wiki/External-Power)
+* [Assembling Your Own](https://github.com/NPoole/BeanCounter/wiki/DIY)
