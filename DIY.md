@@ -14,9 +14,9 @@ The 3D Printed portion of the BeanCounter can be SLA printed from any resin that
 
 You should reference the Eagle design files while assembling the PCB, but I've also prepared an [Assembly Sheet]() for easy reference. You can find the assembly sheet in the `docs` directory of this repo. If you have experience with reflow soldering, I recommend ordering a stencil from your PCB manufacturer and reflow soldering the assembly. If you don't have the tools or experience to reflow solder the board, you may be able to solder it with an iron, the only challenge will be the ATtiny, which is a small leadless package. You should be able to manage by tinning the pads with solder and then using a hot air soldering station to keep the solder molten while mounting the package with tweezers. It will be tricky, but it's possible. 
 
-The following is a list of parts that you'll need to populate the boards. The parts marked with an asterisk (*) are parts that would be difficult to substitute. Everything else on the list could easily be substituted for an equivalent part from a different manufacturer. The battery holder is not included on this BOM. If you want to use the coin cell battery you'll need a Linx Technologies BAT-HLD-001-TR or equivalent battery holder. Otherwise, you can use whatever battery holder you'd like, attach it with strong mounting tape, and solder the leads to the GND and 3V external power pins. 
+The following is a list of parts that you'll need to populate the boards. The parts marked with an asterisk (*) are parts that would be difficult to substitute. Everything else on the list could easily be substituted for an equivalent part from a different manufacturer. The battery holder is not included on this BOM. If you want to use the coin cell battery you'll need a Linx Technologies BAT-HLD-001-TR or equivalent battery holder. Otherwise, you can use whatever battery holder you'd like, attach it with strong mounting tape, and solder the leads to the GND and 3V external power pins. Also not included below are the header pins necessary to solder the two boards together. You can use header pins pulled out of the plastic spacer of male breakaway header strips or any sufficiently stiff wire. 
 
-## Bill of Materials
+### Bill of Materials
 |     |                           |                        |                                                | 
 |-----|---------------------------|------------------------|------------------------------------------------| 
 | Qty | Manufacturer              | Mfg Part #             | Description / Value                            | 
@@ -30,3 +30,10 @@ The following is a list of parts that you'll need to populate the boards. The pa
 | 2   | C&K                       | PTS526SM20SMTR21 LFS   | SWITCH TACT SMT 5.2MM 160GF LONG               | 
 | 1   | Nidec Copal Electronics   | CUS-12TB               | SWITCH SLIDE SPDT 300MA 4V                     | 
 | 1   | **Microchip Technology**      | **ATTINY861V-10MU**        | **MCU AVR 8K FLASH 512B EE 512B SRAM**             | 
+
+## Final Assembly
+
+With the PCBs each populated, you need to mount them in the chassis. This should be as simple as snapping them into place and then soldering some pin headers. Every through-hole on the front PCB has a mate on the back PCB and a pin should be soldered through all of them (although on production units, the GND and 3V pins next to the lanyard hole will not have pins through them) The only electrically necessary pins are the two above the BeanCounter logo, which carry power to the IR LEDs. The rest of the pins are used as mechanical fasteners. You should take care to press the two boards together while soldering the pins in place so that they are seated as firmly in the chassis as possible. 
+
+## Programming
+
